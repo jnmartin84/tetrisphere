@@ -1,0 +1,19 @@
+#include <ultra64.h>
+
+/* Interleaved signed geometry/interpolation scratch components. */
+s16 D_8015F7D0;
+s16 D_8015F7D2;
+s16 D_8015F7D4;
+s16 D_8015F7D6;
+s16 D_8015F7D8;
+s16 D_8015F7DA;
+s16 D_8015F7DC;
+s16 D_8015F7DE;
+s16 D_8015F7E0;
+s16 D_8015F7E2;
+s16 D_8015F7E4;
+s16 D_8015F7E6;
+s16 D_8015F7E8;
+s16 D_8015F7EA;
+s16 D_8015F7EC;
+s16 D_8015F7EE;

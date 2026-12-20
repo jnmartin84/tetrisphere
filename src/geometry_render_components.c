@@ -1,0 +1,19 @@
+#include <ultra64.h>
+
+/* Signed geometry normals, render indices and saved components. */
+s16 D_8015F878;
+s16 D_8015F87A;
+s16 D_8015F87C;
+s16 D_8015F87E;
+s16 D_8015F880;
+s16 D_8015F882;
+s16 D_8015F884;
+s16 D_8015F886;
+s16 D_8015F888;
+s16 D_8015F88A;
+s16 D_8015F88C;
+s16 D_8015F88E;
+s16 D_8015F890;
+s16 D_8015F892;
+s16 D_8015F894;
+s16 D_8015F896;
